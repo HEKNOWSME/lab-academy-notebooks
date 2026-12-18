@@ -17,8 +17,8 @@ async function get(url, as = 'json') {
     if (res.ok) return as === 'json' ? res.json() : res.text();
     // 403: locked or members only; 404: gone. Neither belongs here.
     if (res.status === 403 || res.status === 404) return null;
-    if (attempt === 3) throw new Error(`${url}: ${res.status || res.error}`);
-    await new Promise((r) => setTimeout(r, 5_000 * attempt));
+    if (attempt === 5) throw new Error(`${url}: ${res.status || res.error}`);
+    await new Promise((r) => setTimeout(r, 10_000 * attempt));
   }
 }
 
