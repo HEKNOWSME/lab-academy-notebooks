@@ -30,7 +30,7 @@ The lessons live on the site; this repository only mirrors them. Change a lesson
 | --- | --- |
 | [Start here · Season odds: what are the chances this season?](https://claudistack.vercel.app/learn/stats-for-ml-labs/start-here) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/stats-for-ml-labs/start-here.ipynb) |
 
-## [Machine Learning Engineering Labs](https://claudistack.vercel.app/learn/ml-engineering-labs)
+## [Machine Learning Engineering Labs: from raw data to a decision](https://claudistack.vercel.app/learn/ml-engineering-labs)
 
 | Lesson | Notebook |
 | --- | --- |
@@ -89,3 +89,22 @@ The lessons live on the site; this repository only mirrors them. Change a lesson
 | Lesson | Notebook |
 | --- | --- |
 | [Start here: five systems, one rubric](https://claudistack.vercel.app/learn/ai-capstones/start-here) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/ai-capstones/start-here.ipynb) |
+
+## [Cloud and DevOps Labs for AI Engineers](https://claudistack.vercel.app/learn/cloud-devops-labs)
+
+| Lesson | Notebook |
+| --- | --- |
+| [Start here · Product: Isoko, a price board that farmers can trust](https://claudistack.vercel.app/learn/cloud-devops-labs/start-here) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/start-here.ipynb) |
+| [Set up your computer, once](https://claudistack.vercel.app/learn/cloud-devops-labs/set-up) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/set-up.ipynb) |
+| [Lab 1 · Linux, processes and logs: read what your server tells you](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-01-linux-logs) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-01-linux-logs.ipynb) |
+| [Lab 2 · Networks: a name, a port and a lock](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-02-networks) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-02-networks.ipynb) |
+| [Lab 3 · Containers: a small box, built in seconds](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-03-containers) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-03-containers.ipynb) |
+| [Lab 4 · State: 134 reports that must not disappear](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-04-state) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-04-state.ipynb) |
+| [Lab 5 · A pipeline for every change](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-05-pipeline) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-05-pipeline.ipynb) |
+| [Lab 6 · Releases without fear](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-06-releases) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-06-releases.ipynb) |
+| [Lab 7 · Identity: a key that opens only one door](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-07-identity) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-07-identity.ipynb) |
+| [Lab 8 · Private networks and storage](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-08-private-networks) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-08-private-networks.ipynb) |
+| [Lab 9 · Servers, containers or functions](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-09-compute) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-09-compute.ipynb) |
+| [Lab 10 · The bill](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-10-bill) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-10-bill.ipynb) |
+| [Lab 11 · Infrastructure as code](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-11-iac) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-11-iac.ipynb) |
+| [Lab 12 · Kubernetes: the loop that repairs](https://claudistack.vercel.app/learn/cloud-devops-labs/lab-12-kubernetes) | [Open in Colab](https://colab.research.google.com/github/HEKNOWSME/lab-academy-notebooks/blob/main/cloud-devops-labs/lab-12-kubernetes.ipynb) |
